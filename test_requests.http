@@ -1,0 +1,24 @@
+### Get all users
+GET http://127.0.0.1:5000/users
+
+### Create user
+POST http://127.0.0.1:5000/users
+Content-Type: application/json
+
+{
+  "id": "001",
+  "name": "Mayur",
+  "email": "mayur@example.com"
+}
+
+### Update user
+PUT http://127.0.0.1:5000/users/001
+Content-Type: application/json
+
+{
+  "name": "Mayur Nikumbh",
+  "email": "newemail@gmail.com"
+}
+
+### Delete user
+DELETE http://127.0.0.1:5000/users/001
